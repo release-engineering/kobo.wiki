@@ -27,4 +27,4 @@ https://admin.fedoraproject.org/updates/kobo
 
 # Documentation
 
-* 
+* https://github.com/release-engineering/kobo/wiki/Kobo-Hub-Client-Worker-by-kobo-admin-howto
