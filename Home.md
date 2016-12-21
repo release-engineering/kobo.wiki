@@ -24,7 +24,3 @@ https://admin.fedoraproject.org/updates/kobo
 * Follow PEP-8 and use pylint to make sure your code has proper coding style and has no bugs
 * Make it Python 2.4 and Django 1.6 compatible
 * When the patch is ready (git format-patch), open an bugzilla and attach it
-
-# Documentation
-
-* https://github.com/release-engineering/kobo/wiki/Kobo-Hub-Client-Worker-by-kobo-admin-howto
