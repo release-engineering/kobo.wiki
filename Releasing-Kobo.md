@@ -14,6 +14,16 @@ Make tag: kobo-\<version\>
 
 Example: 0.7.0, kobo-0.7.0
 
+3. Upload the release to PyPI
+
+GitHub will create a tarball automatically, however it is not suitable for being uploaded to PyPI, because it misses `PKG-INFO` file that `setuptools` need to generate. Therefore you need to run `setup.py sdist` to create a valid tarball and upload that. Make sure you are doing this while the release tag is checked out.
+
+Example:
+```
+git checkout kobo-0.6.0
+python setup.py sdist upload
+```
+
 # Fedora/EPEL release
 
 1. Update dist-git for Fedora, EPEL
