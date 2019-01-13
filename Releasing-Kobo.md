@@ -4,24 +4,18 @@
 
 Example: https://github.com/release-engineering/kobo/commit/597412cd4b843ddc57a50d8ebc88a77660588b3e
 
-2. Create a release
-
-At: https://github.com/release-engineering/kobo/releases
-
-Make release: \<version\>
-
-Make tag: kobo-\<version\>
-
-Example: 0.7.0, kobo-0.7.0
+2. Tag the commit as kobo-<version> and push the tag.
 
 3. Upload the release to PyPI
 
-GitHub will create a tarball automatically, however it is not suitable for being uploaded to PyPI, because it misses `PKG-INFO` file that `setuptools` need to generate. Therefore you need to run `setup.py sdist` to create a valid tarball and upload that. Make sure you are doing this while the release tag is checked out.
+Create and upload a source tarball using `setup.py sdist`. Make sure you are doing this while the release tag is checked out.
 
 Example:
+
 ```
-git checkout kobo-0.6.0
-python setup.py sdist upload
+git checkout kobo-0.9.0
+python setup.py sdist
+twine upload dist/kobo-0.9.0.tar.gz
 ```
 
 # Fedora/EPEL release
@@ -32,12 +26,11 @@ Using fedpkg.  `ssh://pkgs.fedoraproject.org/rpms/kobo`
 
 Work in `master` branch initially.
 
-Use .tar.gz from github release, e.g. 0.7.0.tar.gz - add "kobo-" prefix.
+Use kobo-<version>.tar.gz from pypi.
 
 Example session:
 
 ```
-mv 0.7.0.tar.gz kobo-0.7.0.tar.gz
 fedpkg new-sources kobo-0.7.0.tar.gz
 rpmdev-bumpspec kobo.spec
 vim kobo.spec
