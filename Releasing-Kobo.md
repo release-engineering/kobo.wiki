@@ -4,19 +4,9 @@
 
 Example: https://github.com/release-engineering/kobo/commit/597412cd4b843ddc57a50d8ebc88a77660588b3e
 
-2. Tag the commit as kobo-<version> and push the tag.
+2. Tag the commit as kobo-(version) and push the tag; make sure to use an annotated tag (and signed if possible).
 
-3. Upload the release to PyPI
-
-Create and upload a source tarball using `setup.py sdist`. Make sure you are doing this while the release tag is checked out.
-
-Example:
-
-```
-git checkout kobo-0.9.0
-python setup.py sdist
-twine upload dist/kobo-0.9.0.tar.gz
-```
+3. After a short delay, the new release will automatically appear on PyPI; confirm at https://pypi.org/project/kobo/.  (If the release does not appear, check for problems in Travis CI.)
 
 # Fedora/EPEL release
 
