@@ -16,7 +16,7 @@ Using fedpkg.  `ssh://pkgs.fedoraproject.org/rpms/kobo`
 
 Work in `master` branch initially.
 
-Use kobo-<version>.tar.gz from pypi.
+Use kobo-\<version\>.tar.gz from pypi.
 
 Example session:
 
@@ -42,4 +42,4 @@ for b in f25 f26 f27 master; do git checkout $b && fedpkg build; done
 
 3. Create bodhi updates
 
-https://bodhi.fedoraproject.org/updates/new , one update per target Fedora/EPEL version.
+If you built for any branches other than master, create updates at https://bodhi.fedoraproject.org/updates/new , one update per target Fedora/EPEL version.
