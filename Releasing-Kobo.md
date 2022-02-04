@@ -8,7 +8,7 @@ Example: https://github.com/release-engineering/kobo/commit/597412cd4b843ddc57a5
 
 3. After a short delay, the new release will automatically appear on PyPI; confirm at https://pypi.org/project/kobo/.  (If the release does not appear, check for problems in Travis CI.)
 
-(FIXME: step (3) is broken as of 2022-02, as the repo migrated away from Travis but release workflow has not been ported to actions yet. Releases can be manually uploaded to PyPI using twine.)
+(**FIXME**: step (3) is broken as of 2022-02, as the repo migrated away from Travis but release workflow has not been ported to actions yet. Releases can be manually uploaded to PyPI using twine.)
 
 # Fedora/EPEL release
 
